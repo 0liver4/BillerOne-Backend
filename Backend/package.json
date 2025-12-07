@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "ts-node server.ts",
+    "build": "tsc",
     "start": "node dist/server.js",
-    "build": "tsc"
+    "dev": "nodemon --exec ts-node server.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.86.0",
